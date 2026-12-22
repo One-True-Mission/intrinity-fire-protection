@@ -431,6 +431,14 @@ main > .marquee + .section, .page-hero + .section { padding-top: 88px; }
 .review blockquote { margin: 0 0 18px; font-size: 1.3rem; line-height: 1.5; color: var(--text); font-weight: 500; }
 .review figcaption { font-weight: 700; text-transform: uppercase; letter-spacing: .12em; font-size: .85rem; color: var(--link); }
 .review.is-pending blockquote { color: var(--muted); font-style: italic; }
+/* Balance: rating card matches the review card's height; controls sit below without shifting it */
+.reviews-wrap { align-items: stretch; padding-bottom: 76px; }
+.reviews-wrap .carousel { display: flex; flex-direction: column; }
+.reviews-wrap .reviews-viewport { flex: 1; }
+.reviews-wrap .reviews-track { height: 100%; }
+.reviews-wrap .review { display: flex; flex-direction: column; justify-content: center; }
+.reviews-wrap .carousel-controls { position: absolute; left: 0; right: 0; top: 100%; }
+.rating-card { display: flex; flex-direction: column; align-items: center; justify-content: center; }
 
 /* ---------- Service area ---------- */
 .area-card { padding: 30px; }
